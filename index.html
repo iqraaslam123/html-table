@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Library Conference Room Booking</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="app.css">
+</head>
+
+<body>
+    <div class="container">
+        <header>
+            <h1>Library Conference Room Booking</h1>
+            <p class="subtitle">Room reservation schedule for the first week</p>
+        </header>
+
+        <div class="status-legend">
+            <div class="status-item">
+                <div class="status-color free-color"></div>
+                <span>Available</span>
+            </div>
+            <div class="status-item">
+                <div class="status-color booked-color"></div>
+                <span>Booked</span>
+            </div>
+            <div class="status-item">
+                <div class="status-color private-color"></div>
+                <span>Private Use</span>
+            </div>
+            <div class="status-item">
+                <div class="status-color weekend-color"></div>
+                <span>Weekend (Limited Hours)</span>
+            </div>
+        </div>
+
+        <div class="booking-container">
+            <div class="table-container">
+                <table>
+                    <thead>
+                        <tr>
+                            <th rowspan="2" class="time-header">Time</th>
+                            <th colspan="7">Day of the Week</th>
+                        </tr>
+                        <tr>
+                            <th>Sunday</th>
+                            <th>Monday</th>
+                            <th>Tuesday</th>
+                            <th>Wednesday</th>
+                            <th>Thursday</th>
+                            <th>Friday</th>
+                            <th>Saturday</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td class="time">08:00-09:00</td>
+                            <td class="weekend">Closed</td>
+                            <td class="booked">Scrapbooking Club</td>
+                            <td class="free">Free</td>
+                            <td class="booked">Job Interview Workshop</td>
+                            <td class="booked">Faculty Meeting</td>
+                            <td class="free">Free</td>
+                            <td class="weekend">Closed</td>
+                        </tr>
+                        <tr>
+                            <td class="time">09:00-10:00</td>
+                            <td class="weekend">Closed</td>
+                            <td class="booked">Sport Activities</td>
+                            <td class="free">Free</td>
+                            <td class="booked">Chemistry Tutoring</td>
+                            <td class="booked">Maths Tutoring</td>
+                            <td class="booked">Research Group A</td>
+                            <td class="weekend">Closed</td>
+                        </tr>
+                        <tr>
+                            <td class="time">10:00-11:00</td>
+                            <td class="weekend">Closed</td>
+                            <td class="private">Private Use</td>
+                            <td class="free">Free</td>
+                            <td class="booked">Alumni Meeting</td>
+                            <td class="booked">Language Club</td>
+                            <td class="private">Private Use</td>
+                            <td class="weekend">Closed</td>
+                        </tr>
+                        <tr>
+                            <td class="time">11:00-12:00</td>
+                            <td class="weekend">Library Opens at 12:00</td>
+                            <td class="booked">Reading Club</td>
+                            <td class="booked">Student Success Webinar</td>
+                            <td class="free">Free</td>
+                            <td class="booked">Debate Society</td>
+                            <td class="free">Free</td>
+                            <td class="weekend">Library Opens at 12:00</td>
+                        </tr>
+                        <tr>
+                            <td class="time">12:00-13:00</td>
+                            <td class="booked">Community Workshop</td>
+                            <td class="free">Free</td>
+                            <td class="free">Free</td>
+                            <td class="booked">Staff Meeting</td>
+                            <td class="booked">IT Club</td>
+                            <td class="booked">Friday Prayers Gathering</td>
+                            <td class="booked">Children's Story Time</td>
+                        </tr>
+                        <tr>
+                            <td class="time">13:00-14:00</td>
+                            <td class="booked">Maths Tutoring</td>
+                            <td class="free">Free</td>
+                            <td class="booked">Research Group B</td>
+                            <td class="booked">Career Counseling</td>
+                            <td class="free">Free</td>
+                            <td class="booked">Faculty Development</td>
+                            <td class="booked">Creative Writing Workshop</td>
+                        </tr>
+                        <tr>
+                            <td class="time">14:00-15:00</td>
+                            <td class="free">Free</td>
+                            <td class="booked">Science Club</td>
+                            <td class="free">Free</td>
+                            <td class="booked">Student Council</td>
+                            <td class="private">Private Use</td>
+                            <td class="free">Free</td>
+                            <td class="booked">Art Appreciation Group</td>
+                        </tr>
+                        <tr>
+                            <td class="time">15:00-16:00</td>
+                            <td class="weekend">Library Closes at 16:00</td>
+                            <td class="booked">Robotics Club</td>
+                            <td class="free">Free</td>
+                            <td class="booked">History Society</td>
+                            <td class="free">Free</td>
+                            <td class="weekend">Library Closes at 16:00</td>
+                            <td class="weekend">Library Closes at 16:00</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+            
+            <div class="contact-info">
+                <p>For room reservation, please contact: <a href="mailto:library@sun-pater.edu.qa">library@sun-pater.edu.qa</a></p>
+                <p class="mobile-only">Swipe horizontally to view full table</p>
+            </div>
+        </div>
+
+        <div class="footer">
+            <p><strong>Name:</strong>Iqra Aslam</p>
+            <!-- <p><strong>Registration:</strong> SP2024-7890</p> -->
+            <p><strong>Note:</strong> Weekend hours are limited (Sunday: 12:00-16:00, Saturday: 12:00-16:00)</p>
+        </div>
+    </div>
+
+
+</body>
+</html>
